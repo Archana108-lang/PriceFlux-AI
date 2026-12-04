@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+data/*.db
+data/*.db-*
+data/*.joblib
+data/*.tmp
+.streamlit/secrets.toml

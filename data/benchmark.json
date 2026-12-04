@@ -1,0 +1,8 @@
+{
+  "samples": 100,
+  "p95_engine_ms": 16.38276220000563,
+  "mean_engine_ms": 14.987818200001044,
+  "predicted_optimized_revenue": 7099005.870000003,
+  "synthetic_observed_baseline": 6961338.97124396,
+  "warning": "Different demand estimators; not causal uplift evidence"
+}
