@@ -45,26 +45,33 @@ Static pricing cannot readily respond to changes in customer interest, stock ava
 
 Add actual screenshots to `docs/images/` using the suggested filenames below. The image embeds are commented out until the corresponding files are available; remove the comment markers after adding each screenshot.
 
-### 3.1 Price optimizer dashboard
-<!-- ![Price optimizer dashboard](docs/images/dashboard.png) -->
+## 03 · Application screenshots
 
-### 3.2 Searchable product catalog and inventory
-<!-- ![Product catalog](docs/images/product-catalog.png) -->
+### 3.1 PriceFlux AI – Main Workspace
 
-### 3.3 Market signals and pricing inputs
-<!-- ![Market signals](docs/images/market-signals.png) -->
+<img width="956" height="417" alt="Screenshot 2026-12-13 200940" src="https://github.com/user-attachments/assets/a23ebbb2-c635-4118-912f-f9d7565afd9d" />
 
-### 3.4 Optimization results and price comparison
-<!-- ![Optimization results](docs/images/optimization-results.png) -->
+### 3.2 Searchable Product Catalog and Inventory
 
-### 3.5 Explainability — SHAP
-<!-- ![SHAP explanation](docs/images/shap-explanation.png) -->
+<img width="953" height="413" alt="Screenshot 2026-12-13 201706" src="https://github.com/user-attachments/assets/1f1b2aeb-6a31-4d77-b019-3d998906bc79" />
 
-### 3.6 Pricing history and deletion controls
-<!-- ![Pricing history](docs/images/pricing-history.png) -->
+### 3.3 Market Signals and Pricing Inputs
 
-### 3.7 Monitoring (optional)
-<!-- ![Monitoring dashboard](docs/images/monitoring.png) -->
+<img width="953" height="406" alt="Screenshot 2026-12-13 202443" src="https://github.com/user-attachments/assets/3de90f37-8b90-43a9-9990-b48893296c19" />
+
+<img width="956" height="386" alt="Screenshot 2026-12-13 202603" src="https://github.com/user-attachments/assets/09e46598-fd8a-4e71-988c-4803469e4ac7" />
+
+
+### 3.4 Optimization Results and Price Comparison
+
+<img width="950" height="388" alt="Screenshot 2026-12-13 202732" src="https://github.com/user-attachments/assets/cc34a862-e934-4627-8120-d58e8b0d890c" />
+
+
+### 3.5 Explainable AI — SHAP Analysis
+
+<img width="934" height="310" alt="Screenshot 2026-12-13 202825" src="https://github.com/user-attachments/assets/258dff1e-227f-4246-a601-e332df086c7d" />
+
+<img width="715" height="329" alt="Screenshot 2026-12-13 202917" src="https://github.com/user-attachments/assets/999bc1d3-85e4-4f17-97e3-129644220990" />
 
 Dashboard values are synthetic inputs or model estimates, not measured commercial outcomes.
 
